@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Minh
 
-<!--
-**minh-kendo25/minh-kendo25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Building interactive web tools with React, TypeScript & AI.**
 
-Here are some ideas to get you started:
+Mình làm ứng dụng web và công cụ AI cho những việc như dựng video từ slide hay luyện Kanji.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+### Slide to Video AI
+
+Turn PowerPoint speaker notes into narrated videos. Edit slides, voice and demo clips on a timeline, then export to MP4.
+
+[![Slide to Video AI editor with a slide preview and a timeline for slides, voice and video](slide-to-video-editor.png)](https://github.com/minh-kendo25/Silde-to-Video-AI#readme)
+
+[Explore the project](https://github.com/minh-kendo25/Silde-to-Video-AI#readme) · [Windows releases](https://github.com/minh-kendo25/Silde-to-Video-AI/releases)
+
+### Kanji Kachi
+
+A web app for practicing Japanese kanji for JLPT N5 and N4, with exercises for recalling characters and meanings.
+
+[Explore the project](https://github.com/minh-kendo25/Kanji-SpeedMaster#readme)
