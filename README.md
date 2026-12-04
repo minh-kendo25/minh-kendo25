@@ -2,9 +2,17 @@
 
 **Building interactive web tools with React, TypeScript & AI.**
 
-Mình làm ứng dụng web và công cụ AI cho những việc như dựng video từ slide hay luyện Kanji.
+Mình làm thư viện giao diện React, công cụ dựng video từ slide và ứng dụng luyện Kanji.
 
 ## Featured projects
+
+### VietBlock
+
+A bilingual React UI library with interactive 3D demos, downloadable templates, and AI integration.
+
+[![VietBlock gallery with dark mode, category filters, and React template previews](https://raw.githubusercontent.com/minh-kendo25/VietBlock/main/docs/assets/screenshots/gallery-dark.jpg)](https://vietblock.vercel.app/)
+
+[Open the demo](https://vietblock.vercel.app/) · [View source](https://github.com/minh-kendo25/VietBlock)
 
 ### Slide to Video AI
 
