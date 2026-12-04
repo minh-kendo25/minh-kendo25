@@ -2,7 +2,7 @@
 
 **Building interactive web tools with React, TypeScript & AI.**
 
-Mình làm thư viện giao diện React, công cụ dựng video từ slide và ứng dụng luyện Kanji.
+Mình làm thư viện giao diện React và công cụ AI để dựng video từ slide.
 
 ## Featured projects
 
@@ -21,9 +21,3 @@ Turn PowerPoint speaker notes into narrated videos. Edit slides, voice and demo 
 [![Slide to Video AI editor with a slide preview and a timeline for slides, voice and video](slide-to-video-editor.png)](https://github.com/minh-kendo25/Silde-to-Video-AI#readme)
 
 [Explore the project](https://github.com/minh-kendo25/Silde-to-Video-AI#readme) · [Windows releases](https://github.com/minh-kendo25/Silde-to-Video-AI/releases)
-
-### Kanji Kachi
-
-A web app for practicing Japanese kanji for JLPT N5 and N4, with exercises for recalling characters and meanings.
-
-[Explore the project](https://github.com/minh-kendo25/Kanji-SpeedMaster#readme)
